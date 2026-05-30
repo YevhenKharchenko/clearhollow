@@ -1,5 +1,5 @@
 .about-section {
-  background: #fdfff6;
+  background: #003486;
 
   @include media(desktop) {
   }
@@ -7,12 +7,14 @@
 
 .about-bg-wrapper {
   padding-top: 64px;
+  padding-bottom: 64px;
   max-width: 375px;
   margin-left: auto;
   margin-right: auto;
 
   @include media(desktop) {
-    padding-top: 0;
+    padding-top: 100px;
+    padding-bottom: 100px;
     max-width: 1440px;
   }
 }
@@ -25,18 +27,17 @@
 .about-content-wrapper {
   display: flex;
   flex-direction: column;
-  gap: 30px;
+  gap: 28px;
 
   @include media(desktop) {
-    flex-direction: row-reverse;
+    flex-direction: row;
     justify-content: space-between;
-    align-items: center;
+    align-items: start;
   }
 }
 
 .about-text-wrapper {
   @include media(desktop) {
-    max-width: 582px;
   }
 }
 
@@ -51,46 +52,16 @@
   gap: 24px;
 
   @include media(desktop) {
-  }
-}
-
-.about-top-text {
-  font-family: 'Instrument Sans', sans-serif;
-  font-weight: 400;
-  font-size: 20px;
-  line-height: 1.4;
-  text-transform: lowercase;
-  color: #3f4235;
-
-  @include media(desktop) {
-    font-size: 24px;
-    line-height: 1.33333;
-    max-width: 542px;
-    margin-bottom: 8px;
-  }
-}
-
-.about-title-span {
-  text-transform: capitalize;
-
-  @include media(desktop) {
-  }
-}
-
-.about-span {
-  font-weight: 700;
-
-  @include media(desktop) {
+    max-width: 629px;
   }
 }
 
 .about-text {
-  font-family: 'Instrument Sans', sans-serif;
+  font-family: 'Kanit', sans-serif;
   font-weight: 400;
   font-size: 16px;
   line-height: 1.5;
-  text-transform: capitalize;
-  color: #3f4235;
+  color: #fff;
 
   @include media(desktop) {
     font-size: 18px;
@@ -103,7 +74,7 @@
   margin-right: auto;
 
   @include media(desktop) {
-    min-width: 574px;
+    min-width: 447px;
     margin: 0;
   }
 }

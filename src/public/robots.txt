@@ -3,4 +3,4 @@ Disallow: /admin/
 Disallow: /private/
 Allow: /
 
-Sitemap: https://ironledge.online/sitemap.xml
+Sitemap: https://clearhollow.site/sitemap.xml
